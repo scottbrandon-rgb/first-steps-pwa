@@ -1,0 +1,12 @@
+{
+  "name": "hfc-first-steps",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "routes": [{ "pattern": "firststeps.harrisonfaith.church", "custom_domain": true }],
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "single-page-application",
+    // "none" keeps /index.html a direct 200, which the service worker caches.
+    "html_handling": "none"
+  }
+}
